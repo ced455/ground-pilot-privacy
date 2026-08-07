@@ -12,7 +12,7 @@ Hébergé via **GitHub Pages** (le dépôt applicatif peut rester privé).
 | Terms of use (CGU) | https://ced455.github.io/ground-pilot-privacy/terms.html |
 | Accueil | https://ced455.github.io/ground-pilot-privacy/ |
 
-Contact déclaré dans les pages : `cedric.72@hotmail.fr`
+Contact déclaré dans les pages : `laverte.tech@gmail.com`
 
 ## Contenu
 
